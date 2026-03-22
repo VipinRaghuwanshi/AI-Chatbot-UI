@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vipin AI</title>
+
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded" />
+
+  <style>
+    #chat-container::-webkit-scrollbar {
+      width: 5px;
+    }
+
+    #chat-container::-webkit-scrollbar-thumb {
+      background: #e5e7eb;
+      border-radius: 10px;
+    }
+
+    /* 🔥 PREMIUM GRADIENT TEXT */
+    .fancy-text {
+      background: linear-gradient(90deg, #6366f1, #a855f7, #ec4899, #6366f1);
+      background-size: 300%;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: gradientFlow 6s ease infinite;
+      text-shadow:
+        0 0 20px rgba(168, 85, 247, 0.3),
+        0 0 40px rgba(99, 102, 241, 0.2);
+    }
+
+    @keyframes gradientFlow {
+      0% {
+        background-position: 0%
+      }
+
+      50% {
+        background-position: 100%
+      }
+
+      100% {
+        background-position: 0%
+      }
+    }
+
+    .fade-up-out {
+      animation: fadeUpOut 1.2s ease forwards;
+    }
+
+    @keyframes fadeUpOut {
+      0% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      100% {
+        opacity: 0;
+        transform: translateY(-40px);
+      }
+
+    }
+  </style>
+</head>
+
+<body class="bg-[#0f172a] text-white h-screen flex flex-col">
+
+  <!-- Chat Area -->
+  <main id="chat-container" class="flex-1 overflow-y-auto px-6 py-20 md:px-20 lg:px-64 space-y-8">
+
+    <!-- 🔥 HERO TEXT -->
+    <div id="welcome-msg" class="text-center py-20 space-y-6">
+      <h1 id="intro-text" class="text-5xl font-bold fancy-text"></h1>
+      <h2 id="second-text" class="text-2xl text-gray-400"></h2>
+    </div>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="p-6 bg-[#0f172a]">
+    <div class="max-w-3xl mx-auto">
+
+      <div class="relative flex items-end bg-[#1e293b] rounded-[32px] p-2 pr-3">
+
+        <textarea id="input" rows="1" placeholder="Ask anything..."
+          class="flex-1 bg-transparent text-white p-4 pl-6 outline-none resize-none max-h-52 overflow-y-auto"
+          style="line-height:1.5rem;"></textarea>
+
+        <div class="flex items-center h-[56px] px-1">
+
+          <button id="micBtn" class="w-10 h-10 flex items-center justify-center bg-indigo-500 text-white rounded-full">
+            <span class="material-symbols-rounded">graphic_eq</span>
+          </button>
+
+          <button id="ask"
+            class="hidden w-10 h-10 flex items-center justify-center bg-indigo-500 text-white rounded-full">
+            <span class="material-symbols-rounded">arrow_upward</span>
+          </button>
+
+          <button id="stopBtn"
+            class="hidden w-10 h-10 flex items-center justify-center rounded-full bg-gray-200 hover:bg-gray-300 transition">
+
+            <div class="w-3.5 h-3.5 bg-indigo-500 rounded-sm"></div>
+
+          </button>
+
+          </button>
+
+        </div>
+
+      </div>
+
+      <p class="text-xs text-gray-500 text-center mt-3">
+        Built by Vipin Raghuwanshi ⚡
+      </p>
+
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
